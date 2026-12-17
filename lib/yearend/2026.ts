@@ -159,7 +159,6 @@ export const yearEnd2026: YearEndConcert = {
           credits: [{ names: ['주현지'] }, { label: '댄서', names: ganada(['김소라', '이동원', '김수지', '이은진', '장선준']) }],
         },
         { kind: 'song', title: '발걸음', source: { kind: 'artist', name: '에메랄드캐슬' }, credits: [{ names: ['이재근'] }] },
-        { kind: 'song', title: 'Firework', source: { kind: 'musical', name: '물랑루즈' }, credits: [{ names: ['최유정'] }] },
         {
           kind: 'song',
           title: '널 사랑하지 않아',
@@ -279,14 +278,14 @@ export const yearEnd2026: YearEndConcert = {
         },
         {
           kind: 'song',
-          title: 'Do You Hear the People Sing?',
+          title: 'One Day More',
           source: { kind: 'musical', name: '레미제라블' },
           blurb: '우리의 첫 정극 〈레미제라블〉,|그 추억을 다시 무대로 ✊',
           credits: LES_MIS,
         },
         {
           kind: 'song',
-          title: 'One Day More',
+          title: 'Do You Hear the People Sing?',
           source: { kind: 'musical', name: '레미제라블' },
           blurb: '우리의 첫 정극 〈레미제라블〉,|그 추억을 다시 무대로 ✊',
           credits: LES_MIS,
@@ -353,10 +352,14 @@ export const yearEnd2026: YearEndConcert = {
         },
         {
           kind: 'song',
-          title: 'Love Is an Open Door',
+          title: 'Let It Go',
           source: { kind: 'musical', name: '겨울왕국' },
-          blurb: '연말에 겨울왕국은 못 참지! ❄️',
-          credits: [{ names: ['이유림', '김태균'] }],
+          blurb: '엘사·안나·올라프,|아렌델 완전체 집결 ❄️',
+          credits: [
+            { label: '엘사', names: ['이유림'] },
+            { label: '안나', names: ['서주리'] },
+            { label: '올라프', names: ['안준익'] },
+          ],
         },
         {
           kind: 'song',
@@ -367,14 +370,10 @@ export const yearEnd2026: YearEndConcert = {
         },
         {
           kind: 'song',
-          title: 'Let It Go',
+          title: 'Love Is an Open Door',
           source: { kind: 'musical', name: '겨울왕국' },
-          blurb: '엘사·안나·올라프,|아렌델 완전체 집결 ❄️',
-          credits: [
-            { label: '엘사', names: ['이유림'] },
-            { label: '안나', names: ['서주리'] },
-            { label: '올라프', names: ['안준익'] },
-          ],
+          blurb: '연말에 겨울왕국은 못 참지! ❄️',
+          credits: [{ names: ['이유림', '김태균'] }],
         },
         {
           kind: 'event',
